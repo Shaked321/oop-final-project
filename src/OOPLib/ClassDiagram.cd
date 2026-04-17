@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Book">
+    <Position X="8.75" Y="1.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AEQBEAIAAAABAARCAABYAEAkAEAAAABAACAhEAAAAAY=</HashCode>
+      <FileName>Book.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Date">
+    <Position X="8.75" Y="4.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AgAAAQAAAAEQAAAAAAAQAQABGAAAAAABGAAgAAAiARA=</HashCode>
+      <FileName>Date.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Library_DB">
+    <Position X="5.5" Y="3.25" Width="2.25" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+      <Compartment Name="Nested Types" Collapsed="false" />
+    </Compartments>
+    <NestedTypes>
+      <Struct Name="Library_DB::LoanHistory" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>LibraryDB.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+      <Struct Name="Library_DB::ActiveLoan" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>LibraryDB.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+      <Struct Name="Library_DB::Reservation" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>LibraryDB.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>iZCAAyWNkBQWtSjkqYBWzAiAOAlgWQBQxSCOWAEaAgM=</HashCode>
+      <FileName>LibraryDB.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="User">
+    <Position X="2" Y="1.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>EgABAAAAAAAAAAABAAAIAQAQAAAAAQRABCAEAAAAAIA=</HashCode>
+      <FileName>User.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Loaner">
+    <Position X="3.25" Y="4" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AIAAAAAABAAEAAACAABgCAAAIAAAAAAAACAAUAAAAAE=</HashCode>
+      <FileName>User.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Librarian">
+    <Position X="0.75" Y="3.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAQgQAAIAAICAEAAAEAAAAAAAEBAAAACABAIAAAgA=</HashCode>
+      <FileName>User.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

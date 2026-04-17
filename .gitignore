@@ -1,0 +1,31 @@
+# Keep the zip archive out of the repo
+OOPLIBPROJECT.zip
+
+# Visual Studio build artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.vs/
+*.user
+*.suo
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+*.obj
+*.exe
+*.lib
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.vcxproj.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+__MACOSX/
